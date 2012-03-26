@@ -16,7 +16,7 @@ We like spaces and whitespace. This means blocks always go on new lines and spac
 function foo (bar, baz) {
   var x = 1;
   if (x === 1) {
-    x = ( x + 1 ) * 3;
+    x = (x + 1) * 3;
   }
 }
 ```
