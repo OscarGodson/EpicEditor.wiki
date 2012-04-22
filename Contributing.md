@@ -1,4 +1,3 @@
-
 # Contributing to EpicEditor
 
 Suggestions for contributing to EpicEditor. For feature and bug fix contributions we try to loosely follow [Vincent Driessen's git branching model](http://nvie.com/posts/a-successful-git-branching-model/). No fix or feature is too small. Thanks for contributing.
