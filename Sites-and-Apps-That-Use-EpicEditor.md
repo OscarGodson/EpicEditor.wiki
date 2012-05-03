@@ -1,6 +1,6 @@
 ## Currently:
 
-[coming soon]
+- "EpicEditor (for Symphony)" (https://github.com/jensscherbl/EpicEditor)
 
 ## Planned:
 
