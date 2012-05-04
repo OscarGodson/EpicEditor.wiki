@@ -2,7 +2,7 @@ Below is a crude but fairly accurate roadmap for the project. Updated as things
 
 ###0.1.x
 
-AKA, the "do shit right now" version
+AKA, the "do shit the right way" version
 
 - Big breaking changes for the API
   - `import` will be `importFile` and has more functionality
