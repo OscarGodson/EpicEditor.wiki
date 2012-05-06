@@ -22,6 +22,9 @@ AKA, the "do shit the right way" version
   - A faux fullscreen for Firefox and IE that just takes up the entire `window`
 - Updated GitHub theme to match the new style one
 - Saving will be on an interval, not keyup
+- New file schema that allows file metadata
+  - Instead of `{ files: { filename: 'content' } }` it will be more robust and allow custom meta data. Will look like: `{ filename: { content: '...', created: '...', modified: '...' } }`
+- Full support for CRUD events (`create`, `read`, `update`, `remove` [`delete` is a reserved word]) to hook into to allow for easier synchronization with external databases.
 
 ###1.0
 
