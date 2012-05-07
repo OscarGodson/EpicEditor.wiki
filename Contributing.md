@@ -21,7 +21,7 @@ This makes it easier to track stuff down later on.
 We rely on [Jake](https://github.com/mde/jake) to manage tasks, [foounit](http://foounit.com/) for tests and [JSHint](https://github.com/jshint/jshint/) for linting. All of these run on [NodeJS](https://github.com/joyent/node/) and can be installed via [npm](https://github.com/isaacs/npm) as follows:
 
 ```bash
-$ sudo npm install -g jake foounit jshint
+$ sudo npm install -g jake foounit jshint uglify-js marked
 ```
 
 ### Flow
