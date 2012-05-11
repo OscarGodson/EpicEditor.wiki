@@ -14,7 +14,7 @@ If you are fixing a bug you found or adding a feature, please report the bug or 
 $ git commit -a -m "Ticket #[ticket number] - Fixes foo"
 ```
 
-This makes it easier to track stuff down later on.
+This makes it easier to track stuff down later on and will also add the commits directly into the GitHub issue with the matching issue number like comments.
 
 ### Requirements
 
