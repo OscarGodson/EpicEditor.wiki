@@ -24,6 +24,13 @@ We rely on [Jake](https://github.com/mde/jake) to manage tasks, [foounit](http:/
 $ sudo npm install -g jake foounit jshint uglify-js marked
 ```
 
+You'll also need to pull in the Marked submodule. While in your EpicEditor directory:
+
+```bash
+$ git submodule init
+$ git submodule update
+```
+
 ### Flow
 
 1. **Fork** the project.
