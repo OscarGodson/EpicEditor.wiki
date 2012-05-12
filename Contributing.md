@@ -42,6 +42,14 @@ $ git submodule update
 7. **Commit** and push your changes. Try to reference the associated ticket number in your commit message as noted above.
 8. **Submit** your pull request  - ideally targeting the `develop` branch for anything other than hotfixes
 
+### Updating Docs
+
+The flow to update the docs is a little different. Do steps 1 and 2 then:
+
+1. Make your changes to the `/docs` files or `README.md`. _Not the built `index.html`_. That file is generated from the `README.md` file and `/docs/*`.
+2. If you modify the `README.md`, `header.html`, or `footer.html` files you'll need to run `$ jake docs` to build the docs.
+3. Follow steps 7 and 8 above.
+
 A core developer will add a black label with a version number where this was pulled in, i.e. if the fix was included `0.1.1` then we will add a black label with `0.1.1` and close the ticket. **Closed tickets do not mean they are in the release!**
 
 ### Development tips
