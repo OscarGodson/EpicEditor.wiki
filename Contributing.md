@@ -34,12 +34,16 @@ $ git submodule update
 ### Flow
 
 1. **Fork** the project.
-2. **Create a topic branch** e.g. `git checkout -b myfeature develop` `git checkout -b hotfix-1.2.1 master`.
+2. **Create a topic branch** e.g. `$ git checkout -b myfeature develop` `$ git checkout -b hotfix-1.2.1 master`.
 3. **Add tests** where applicable.
-4. **Implement** your feature or bug fix. Changes should be made to the `src/` files, not the built files in `epiceditor/`.
-5. **Run tests**: `jake lint` and `jake test`.
-6. **Rebuild**: If everything is passing, `jake build`.
+4. **Implement** your feature or bug fix. Changes should be made to the `src/` files. _Not the built files in `epiceditor/`._
+5. **Run tests**: `$ jake test` then go to: http://localhost:5057/spec/runner.html
+6. **Rebuild**: If everything is passing, `$ jake build`. This will run linting and if linting fails you'll need to fix your lint errors and run `$ jake build` again.
 7. **Commit** and push your changes. Try to reference the associated ticket number in your commit message as noted above.
 8. **Submit** your pull request  - ideally targeting the `develop` branch for anything other than hotfixes
 
 A core developer will add a black label with a version number where this was pulled in, i.e. if the fix was included `0.1.1` then we will add a black label with `0.1.1` and close the ticket. **Closed tickets do not mean they are in the release!**
+
+### Development tips
+
+- You can run `$ jake build[nolint]` so you can put `debugger;`s or other lint-failing code while you debug.
