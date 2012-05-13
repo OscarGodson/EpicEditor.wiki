@@ -25,6 +25,7 @@ AKA, the "do shit the right way" version
 - New file schema that allows file metadata
   - Instead of `{ files: { filename: 'content' } }` it will be more robust and allow custom meta data. Will look like: `{ filename: { content: '...', created: '...', modified: '...' } }`
 - Full support for CRUD events (`create`, `read`, `update`, `remove` [`delete` is a reserved word]) to hook into to allow for easier synchronization with external databases.
+- Auto localStorage / cache clearing via a new option `clearCache`.
 
 ###1.0
 
@@ -34,6 +35,7 @@ AKA, the "MOAR SUPPORT!" version
 - IE7 support
 - Mobile support for iOS
 - Safari fullscreen support
+- Ability to set options via `data-epiceditor-N` attributes like `data-epiceditor-focus-on-load="true"`
 
 ###1.x
 
