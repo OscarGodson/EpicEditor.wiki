@@ -26,6 +26,7 @@ AKA, the "do shit the right way" version
   - Instead of `{ files: { filename: 'content' } }` it will be more robust and allow custom meta data. Will look like: `{ filename: { content: '...', created: '...', modified: '...' } }`
 - Full support for CRUD events (`create`, `read`, `update`, `remove` [`delete` is a reserved word]) to hook into to allow for easier synchronization with external databases.
 - Auto localStorage / cache clearing via a new option `clearCache`.
+- Save's via <kbd>ctrl</kbd>/<kbd>cmd</kbd>+<kbd>s</kbd> will be caught and trigger a `save()`.
 
 ###1.0
 
