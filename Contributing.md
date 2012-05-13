@@ -2,7 +2,7 @@
 
 Suggestions for contributing to EpicEditor. For feature and bug fix contributions we try to loosely follow [Vincent Driessen's git branching model](http://nvie.com/posts/a-successful-git-branching-model/). No fix or feature is too small. Thanks for contributing.
 
-## Issues
+##Issues
 Before submitting a bug report or feature request, please check to make sure it hasn't already been submitted. You can indicate support for an existing issue by commenting on that issue. When submitting a bug, please include any details necessary to reproduce it (e.g. browser, OS etc). And if you're feeling frisky, include a failing test!
 
 
