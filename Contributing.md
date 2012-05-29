@@ -54,4 +54,4 @@ A core developer will add a black label with a version number where this was pul
 
 ### Development tips
 
-- You can run `$ jake build[nolint]` so you can put `debugger;`s or other lint-failing code while you debug.
+- You can run `$ jake build:force` so you can put `debugger;`s or other lint-failing code while you debug.
