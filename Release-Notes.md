@@ -1,0 +1,53 @@
+#Release Notes
+
+## 0.1.1
+
+### New Features
+
+- `getFiles()` has been added allowing you to easily get all or one files in localStorage ([ticket #85](https://github.com/OscarGodson/EpicEditor/issues/85))
+- EpicEditor now supports fluid width containers and will resize horizontally on the fly. ([ticket #129](https://github.com/OscarGodson/EpicEditor/issues/129))
+
+
+### Updates and Major Bug Fixes
+
+- Fix for `exportFile()` and `file.content` to export spaces as spaces and not `&nbsp;` characters ([ticket #136](https://github.com/OscarGodson/EpicEditor/issues/136))
+- Fix for update event firing before content was actually updated thus showing old content ([ticket #135](https://github.com/OscarGodson/EpicEditor/issues/135))
+- Fix for key shortcuts sometimes getting stuck and always firing and preventing you from typing certain characters ([ticket #133](https://github.com/OscarGodson/EpicEditor/issues/133)) ([ticket #127](https://github.com/OscarGodson/EpicEditor/issues/127))
+- Fix for when clicking on the preview/edit buttons key shortcuts wouldn't work anymore until the editor was clicked again ([ticket #125](https://github.com/OscarGodson/EpicEditor/issues/125))
+- Fix for not being able to do fullscreen, close, fullscreen back to back in Firefox ([ticket #121](https://github.com/OscarGodson/EpicEditor/issues/121))
+- Fix for default file name becoming a stringified element object if there was no ID on the selected element ([ticket #102](https://github.com/OscarGodson/EpicEditor/issues/102))
+- Fix for 2 `<link>` tags being loaded into the previewer iframe on load ([ticket #78](https://github.com/OscarGodson/EpicEditor/issues/78))
+
+## 0.1.0
+### API Changes
+
+- `import` is now `importFile` and has more functionality.
+- `exportHTML` is now `exportFile` and has more functionality.
+- `get` is now `getElement` with more selectors and slightly modified existing ones.
+- `options` is removed and moved as an object into the `EpicEdior` contructor.
+- Added `version` to EpicEditor object to return the current EE version (i.e. `EpicEditor.version`)
+
+### New Features
+
+- Fullscreen in unsupported browsers (Firefox and IE9).
+- Save via <kbd>ctrl</kbd>/<kbd>cmd</kbd>+<kbd>s</kbd>.
+- Full CRUD event support (`create`, `read`, `update`, and `remove` events to hook into with `on()`).
+- Use any parser with the new `parser` option. Just return HTML from a function.
+
+### Updates and Major Bug Fixes
+
+- EpicEditor gets a logo from [@sebnitu](http://github.com/sebnitu).
+- Complete IE9 support.
+- Theming has been completely redone. Instead of everything living in one document and conflicting with each other it will live in these multiple documents: base, editor, and preview.
+- New and much better Markdown parser [Marked](https://github.com/chjj/marked) by [@chjj](http://github.com/chjj). (EpicEditor's own README actually works in EpicEditor finally).
+- New icons with preview/edit specific icons (thanks [@sebnitu](http://github.com/sebnitu)).
+- Better docs (thanks again [@sebnitu](http://github.com/sebnitu)).
+- Updated GitHub theme to match their current theme.
+- Better interval cleanup on `unload()`ing
+
+### Behind-the-scenes Updates
+
+- Full test coverage on every EpicEditor API method using [foounit](https://github.com/foobarfighter/foounit) by @foobarfighter
+- Docs are generated from the README
+- Real builds from the `/src` directory
+- Marked (Markdown parser) has been pulled out from the source and is a git submodule
