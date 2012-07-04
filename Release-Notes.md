@@ -5,11 +5,13 @@
 ### New Features
 
 - `getFiles()` has been added allowing you to easily get all or one files in localStorage ([ticket #85](https://github.com/OscarGodson/EpicEditor/issues/85))
+- A boolean `clientSideStorage` option has been added. Setting it to `false` will make EpicEditor not save to localStorage ([ticket #141](https://github.com/OscarGodson/EpicEditor/issues/141))
 - EpicEditor now supports fluid width containers and will resize horizontally on the fly. ([ticket #129](https://github.com/OscarGodson/EpicEditor/issues/129))
 
 
 ### Updates and Major Bug Fixes
 
+- Fix for EpicEditor not loading in IE9 when run on the local file system ([ticket #137](https://github.com/OscarGodson/EpicEditor/issues/137))
 - Fix for `exportFile()` and `file.content` to export spaces as spaces and not `&nbsp;` characters ([ticket #136](https://github.com/OscarGodson/EpicEditor/issues/136))
 - Fix for update event firing before content was actually updated thus showing old content ([ticket #135](https://github.com/OscarGodson/EpicEditor/issues/135))
 - Fix for key shortcuts sometimes getting stuck and always firing and preventing you from typing certain characters ([ticket #133](https://github.com/OscarGodson/EpicEditor/issues/133)) ([ticket #127](https://github.com/OscarGodson/EpicEditor/issues/127))
