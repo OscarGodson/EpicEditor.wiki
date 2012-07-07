@@ -1,6 +1,7 @@
 ## Currently:
 
 - "EpicEditor (for Symphony)" (https://github.com/jensscherbl/EpicEditor)
+- EpicEditor for Drupal (http://drupal.org/sandbox/erikwebb/1674176)
 
 ## Planned:
 
