@@ -1,5 +1,11 @@
 #Release Notes
 
+## 0.1.2
+
+### Updates and Major Bug Fixes
+
+- Removed <kbd>alt+o</kbd> key command because it was causing problems on non-western keyboards and replaced with a toggling <kbd>alt+p</kbd>. ([ticket #144](https://github.com/OscarGodson/EpicEditor/issues/144))
+
 ## 0.1.1
 
 ### New Features
