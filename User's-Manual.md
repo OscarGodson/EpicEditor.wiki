@@ -156,8 +156,7 @@ if(x){
 \`\`\`
 
 ##Shortcuts Cheat Sheet
-Preview: <kbd>alt+p</kbd>  
-Edit: <kbd>alt+o</kbd>  
+Toggle Preview: <kbd>alt+p</kbd>   
 Fullscreen: <kbd>alt+f</kbd>
 
 ##Having Problems?
