@@ -157,7 +157,7 @@ if(x){
 
 ##Shortcuts Cheat Sheet
 Toggle Preview: <kbd>alt+p</kbd>   
-Fullscreen: <kbd>alt+f</kbd>
+Fullscreen: <kbd>alt+f</kbd>  
 Save: <kbd>cmd/ctrl+s</kbd>
 
 ##Having Problems?
