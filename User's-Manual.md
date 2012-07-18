@@ -158,6 +158,7 @@ if(x){
 ##Shortcuts Cheat Sheet
 Toggle Preview: <kbd>alt+p</kbd>   
 Fullscreen: <kbd>alt+f</kbd>
+Save: <kbd>cmd/ctrl+s</kbd>
 
 ##Having Problems?
 If you're having problems you should contact the developer of the application you're using EpicEditor in. They can then in turn give us a bug report if it's indeed a bug.
