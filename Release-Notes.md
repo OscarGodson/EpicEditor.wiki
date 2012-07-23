@@ -2,9 +2,16 @@
 
 ## 0.1.2
 
+### New Features
+
+- Complete Fullscreen API set. `enterFullscreen()` and `exitFullscreen()` methods and `fullscreenenter` and `fullscreenexit` events have been added ([ticket #156](https://github.com/OscarGodson/EpicEditor/issues/156)) ([ticket #146](https://github.com/OscarGodson/EpicEditor/issues/146))
+- Added boolean `useNativeFullscreen` option ([ticket #146](https://github.com/OscarGodson/EpicEditor/issues/146))
+- Added `is()` method to get the state of the editor ([ticket #88](https://github.com/OscarGodson/EpicEditor/issues/88))
+
 ### Updates and Major Bug Fixes
 
 - Removed <kbd>alt+o</kbd> key command because it was causing problems on non-western keyboards and replaced with a toggling <kbd>alt+p</kbd>. ([ticket #144](https://github.com/OscarGodson/EpicEditor/issues/144)) thanks @jeffhill
+- Preview state is retained when loading after unloading ([ticket #161](https://github.com/OscarGodson/EpicEditor/issues/161))
 
 ## 0.1.1
 
