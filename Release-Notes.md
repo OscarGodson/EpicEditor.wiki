@@ -11,7 +11,7 @@
 ### Updates and Major Bug Fixes
 
 - Removed <kbd>alt+o</kbd> key command because it was causing problems on non-western keyboards and replaced with a toggling <kbd>alt+p</kbd>. ([ticket #144](https://github.com/OscarGodson/EpicEditor/issues/144)) thanks @jeffhill
-- Preview state is retained when loading after unloading ([ticket #161](https://github.com/OscarGodson/EpicEditor/issues/161))
+- Preview state is now retained when loading after unloading ([ticket #161](https://github.com/OscarGodson/EpicEditor/issues/161))
 
 ## 0.1.1
 
