@@ -9,3 +9,4 @@
 
 - Anchor CMS (http://anchorcms.com/)
 - Scotch (http://github.com/techwraith/scotch)
+- Symphony CMS via an extension (http://github.com/tonyarnold/epiceditor/)
