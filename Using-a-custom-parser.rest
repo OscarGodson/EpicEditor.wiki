@@ -1,0 +1,81 @@
+Ejercicios de la unidad 3
+=========================
+
+.. note::
+
+   Enlace a la :doc:`unidad3`
+
+
+Ejercicio 1
+-----------
+
+Crea un nuevo entorno de ejecución que se comporte exactamente igual que el 
+entorno de desarrollo (``dev``), pero que no muestre la barra de depuración.
+Llama a este nuevo entorno ``pru``. Describe los pasos que has dado para 
+resolver el problema.
+
+.. hint::
+
+   Debes crear un nuevo controlador frontal para indicarle al kernel que quieres
+   cargar la configuración ``pru``.
+   
+.. hint::
+
+   Observa el apartado ``web_profiler`` del archivo ``config_dev.yml``. Ahí se
+   indica si se quiere mostrar o no la barra de depuración.
+   
+.. hint::
+
+   En el fichero ``AppKernel.php`` se carga el *bundle* ``AcmeDemoBundle()``
+   de forma selectiva en función del entorno de ejecución que se esté utilizando.
+   
+Ejercicio 2
+-----------
+
+Crea un nuevo *bundle* (llámalo como quieras) con el generador automático de
+*bundles*. Colócalo en el directorio ``fuentes`` (no te asustes, este último es 
+nuevo, no viene en la distribución estándar), en lugar de en ``src`` y define
+el prefijo ``fuentes`` para todas las rutas del *bundle*. Describe los pasos que
+has dado para que todo funcione.
+
+Ejercicio 3
+-----------
+
+Construye una nueva acción que devuelva este sencillo documento *HTML*:
+
+.. code-block:: html+jinja
+
+   <html><body><h1>Hola caracola!</h1></body></html>
+   
+sin utilizar el método ``render`` y, por lo tanto, sin utilizar ninguna plantilla.
+
+.. hint::
+
+   Recuerda que las acciones deben devolver un objeto ``Response``.
+   
+Describe los pasos que has dado para resolver el problema. Transcribe el código que
+has añadido al proyecto.
+
+Ejercicio 4
+-----------
+
+Construye el resto de los enlaces del menú. transcribe el código que has añadido al
+proyecto.
+
+Ejercicio 5
+-----------
+
+Añade las funcionalidades *buscar por energía* y *búsqueda combinada*. Describe los
+pasos que has dado y transcribe el código que has añadido al proyecto.
+
+.. raw:: html
+
+   <div style="background-color: rgb(242, 242, 242); text-align: center; margin: 20px; padding: 10px;">
+   <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/3.0/"><img alt="Licencia Creative Commons" style="border-width:0" src="http://i.creativecommons.org/l/by-nc-sa/3.0/88x31.png" /></a>
+   <br />
+   <span xmlns:dct="http://purl.org/dc/terms/" href="http://purl.org/dc/dcmitype/Text" property="dct:title" rel="dct:type">Desarrollo de Aplicaciones web con Symfony2</span> por <span xmlns:cc="http://creativecommons.org/ns#" property="cc:attributionName">Juan David Rodríguez García (juandavid.rodriguez@ite.educacion.es)</span>
+   <br/>
+   se encuentra bajo una Licencia <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/3.0/">Creative Commons Reconocimiento-NoComercial-CompartirIgual 3.0 Unported</a>.
+   </style>
+   </div>
+   
