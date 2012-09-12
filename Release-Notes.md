@@ -1,9 +1,10 @@
 #Release Notes
 
-## 0.1.2
+## 0.2.0
 
 ### New Features
 
+- IE8 Support
 - Complete Fullscreen API set. `enterFullscreen()` and `exitFullscreen()` methods and `fullscreenenter` and `fullscreenexit` events have been added ([ticket #156](https://github.com/OscarGodson/EpicEditor/issues/156)) ([ticket #146](https://github.com/OscarGodson/EpicEditor/issues/146))
 - Added boolean `useNativeFullscreen` option ([ticket #146](https://github.com/OscarGodson/EpicEditor/issues/146))
 - Added `is()` method to get the state of the editor ([ticket #88](https://github.com/OscarGodson/EpicEditor/issues/88))
