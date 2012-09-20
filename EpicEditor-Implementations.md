@@ -5,6 +5,7 @@
 - AMD EpicEditor Jam package (http://jamjs.org/packages/#/details/EpicEditor)
 - EpicEditor Ruby Gem (http://rubygems.org/gems/epiceditor-rails)
 - Society of Balloons (http://www.matildaapp.com/editor)
+- EpicEditor for Statamic (https://github.com/statamic/Fieldtype-EpicEditor)
 
 ## Planned:
 
