@@ -6,6 +6,7 @@
 - EpicEditor Ruby Gem (http://rubygems.org/gems/epiceditor-rails)
 - Society of Balloons (http://www.matildaapp.com/editor)
 - EpicEditor for Statamic (https://github.com/statamic/Fieldtype-EpicEditor)
+- EpicEditor for Monologue (https://github.com/jipiboily/monologue-markdown)
 
 ## Planned:
 
