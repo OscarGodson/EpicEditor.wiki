@@ -4,13 +4,15 @@
 
 ### New Features
 
-- IE8 Support
 - Complete Fullscreen API set. `enterFullscreen()` and `exitFullscreen()` methods and `fullscreenenter` and `fullscreenexit` events have been added ([ticket #156](https://github.com/OscarGodson/EpicEditor/issues/156)) ([ticket #146](https://github.com/OscarGodson/EpicEditor/issues/146))
 - Added boolean `useNativeFullscreen` option ([ticket #146](https://github.com/OscarGodson/EpicEditor/issues/146))
 - Added `is()` method to get the state of the editor ([ticket #88](https://github.com/OscarGodson/EpicEditor/issues/88))
+- Added `reflow(['width'|'height'])` method to automatically refit the editor in the parent ([ticket #160](https://github.com/OscarGodson/EpicEditor/issues/160))
 
 ### Updates and Major Bug Fixes
 
+- Fixed character encoding bug causing strange characters over the wire in Chrome ([ticket #184](https://github.com/OscarGodson/EpicEditor/issues/184))
+- Fixed Firefox losing space characters ([ticket #178](https://github.com/OscarGodson/EpicEditor/issues/178)) 
 - Removed <kbd>alt+o</kbd> key command because it was causing problems on non-western keyboards and replaced with a toggling <kbd>alt+p</kbd>. ([ticket #144](https://github.com/OscarGodson/EpicEditor/issues/144)) thanks @jeffhill
 - Preview state is now retained when loading after unloading ([ticket #161](https://github.com/OscarGodson/EpicEditor/issues/161))
 
@@ -38,7 +40,9 @@
 - Fix for when clicking on the preview/edit buttons key shortcuts wouldn't work anymore until the editor was clicked again ([ticket #125](https://github.com/OscarGodson/EpicEditor/issues/125))
 - Fix for not being able to do fullscreen, close, fullscreen back to back in Firefox ([ticket #121](https://github.com/OscarGodson/EpicEditor/issues/121))
 - Fix for default file name becoming a stringified element object if there was no ID on the selected element ([ticket #102](https://github.com/OscarGodson/EpicEditor/issues/102))
+- Fixed anchor links opening in new tabs ([ticket #96](https://github.com/OscarGodson/EpicEditor/issues/96))
 - Fix for 2 `<link>` tags being loaded into the previewer iframe on load ([ticket #78](https://github.com/OscarGodson/EpicEditor/issues/78))
+- Safari now uses faux fullscreen ([ticket #6](https://github.com/OscarGodson/EpicEditor/issues/6))
 
 ## 0.1.0
 ### API Changes
