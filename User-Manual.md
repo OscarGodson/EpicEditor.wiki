@@ -1,9 +1,9 @@
-Key Shortcuts:
+## Key Shortcuts:
 
-Mac:
+**Mac:**
 - Preview / Edit Toggle: <kbd>alt+p</kbd>
 - Fullscreen: <kbd>alt+f</kbd>
 
-Windows:
+**Windows:**
 - Preview / Edit Toggle: <kbd>ctrl+alt+p</kbd>
 - Fullscreen: <kbd>ctrl+alt+f</kbd>
