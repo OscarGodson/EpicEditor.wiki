@@ -1,5 +1,19 @@
 #Release Notes
 
+## 0.2.1
+
+### New Features
+
+- You can now customize the text of the tooltips that show up when hovering the icons like Preview, Edit, and Fullscreen. Useful for i18n ([ticket #156](https://github.com/OscarGodson/EpicEditor/issues/198))
+- The default Markdown parser, Marked, was upgraded giving you support for GitHub flavored tables, strikethroughs and breaks. ([ticket #197](https://github.com/OscarGodson/EpicEditor/issues/197))
+- Using the `textarea` option, you can now sync a textarea with the content of the editor. Useful for when you don't want to setup an AJAX form but want to use EE as a textarea replacement. ([ticket #107](https://github.com/OscarGodson/EpicEditor/issues/107))
+
+### Updates and Major Bug Fixes
+
+- Theme paths with `http` or `https` now will ignore the `basePath` option so you link some themes to external CSS. ([ticket #196](https://github.com/OscarGodson/EpicEditor/issues/196))
+- Fixed preview content not being updated when `autoSave` is `false`. ([ticket #195](https://github.com/OscarGodson/EpicEditor/issues/195))
+- Fixed IE9 fullscreen shortcut is triggering menu by changing the shortcut on windows to <kbd>ctrl+alt+f</kbd> ([ticket #82](https://github.com/OscarGodson/EpicEditor/issues/82))
+
 ## 0.2.0
 
 ### New Features
