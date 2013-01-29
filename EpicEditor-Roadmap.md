@@ -1,6 +1,6 @@
 Below is a crude but fairly accurate roadmap for the project. Updated as things solidify.
 
-###0.1.x
+###0.1.x _**(COMPLETE)**_
 
 AKA, the "do shit the right way" version
 
