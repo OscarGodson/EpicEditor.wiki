@@ -3,6 +3,9 @@
 ### Using EpicEditor In Drupal 7
 http://webwash.net/tutorials/using-epiceditor-drupal-7
 
+### Getting Typekit Fonts (and other scripts) working in EpicEditor
+http://blog.amalraghav.com/get-typekit-fonts-working-with-epiceditor-or-inside-iframe/
+
 ## Tips and Tricks
 
 ### Auto grow hack
