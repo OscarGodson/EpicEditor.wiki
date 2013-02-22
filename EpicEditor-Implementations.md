@@ -9,6 +9,7 @@
 - EpicEditor for Statamic (https://github.com/statamic/Fieldtype-EpicEditor)
 - EpicEditor for Monologue (https://github.com/jipiboily/monologue-markdown)
 - PlumaJS (http://plumajs.org)
+- Django EpicEditor (https://pypi.python.org/pypi/django-epiceditor)
 
 ## Planned:
 
