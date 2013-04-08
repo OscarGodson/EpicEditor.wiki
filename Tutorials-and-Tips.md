@@ -13,3 +13,6 @@ https://github.com/OscarGodson/EpicEditor/issues/132#issuecomment-12790768
 
 ### Open in full screen on start
 https://github.com/OscarGodson/EpicEditor/issues/146#issuecomment-7122962
+
+### Using EpicEditor with jQuery
+http://jsbin.com/avofuc/1/edit
