@@ -3,7 +3,7 @@
 ### Using EpicEditor In Drupal 7
 http://webwash.net/tutorials/using-epiceditor-drupal-7
 
-###Using Epiceditor in rails3
+###Using EpicEditor in rails3
 https://github.com/ithinco/blog/blob/gh-pages/_posts/2013-05-27-using-epiceditor-in-rails3.md
 
 ### Getting Typekit Fonts (and other scripts) working in EpicEditor
