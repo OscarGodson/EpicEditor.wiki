@@ -4,15 +4,28 @@
 
 ### New Features
 
-- You can now customize the text of the tooltips that show up when hovering the icons like Preview, Edit, and Fullscreen. Useful for i18n ([ticket #156](https://github.com/OscarGodson/EpicEditor/issues/198))
+- There is now an `autosave` event so you can tell the difference between manual `save()`s and autosaves. It'll also only fire when the content has been changed since the last save. ([ticket #233](https://github.com/OscarGodson/EpicEditor/issues/233)) thanks @Gankro
+- There's now a `focus()` method which you can use to easily focus on the editor. It handles cross browser differences as well as figuring out what to focus on (editor or previewer). ([ticket #223](https://github.com/OscarGodson/EpicEditor/issues/223))
+- If you wanted to hide / disable the fullscreen and/or preview toggle buttons, now you can ([ticket #214](https://github.com/OscarGodson/EpicEditor/issues/214)) thanks @dobozysaurus
+- There is now a `reflow` event you can hook into to know when `reflow()` has been called. ([ticket #210](https://github.com/OscarGodson/EpicEditor/issues/210))
+- You can now customize the text of the tooltips that show up when hovering the icons like Preview, Edit, and Fullscreen. Useful for i18n ([ticket #156](https://github.com/OscarGodson/EpicEditor/issues/198)) thanks @cmtt
 - The default Markdown parser, Marked, was upgraded giving you support for GitHub flavored tables, strikethroughs and breaks. ([ticket #197](https://github.com/OscarGodson/EpicEditor/issues/197))
-- Using the `textarea` option, you can now sync a textarea with the content of the editor. Useful for when you don't want to setup an AJAX form but want to use EE as a textarea replacement. ([ticket #107](https://github.com/OscarGodson/EpicEditor/issues/107))
+- Using the `textarea` option, you can now sync a textarea with the content of the editor. Useful for when you don't want to setup an AJAX form but want to use EE as a textarea replacement. ([ticket #107](https://github.com/OscarGodson/EpicEditor/issues/107)) ([ticket #140](https://github.com/OscarGodson/EpicEditor/issues/140)) ([ticket #212](https://github.com/OscarGodson/EpicEditor/issues/212))
+- Firefox now uses native fullscreen, and EpicEditor also support W3C fullscreen standard ([ticket #22](https://github.com/OscarGodson/EpicEditor/issues/22)) thanks @nkovacs
 
 ### Updates and Major Bug Fixes
 
+- Fix for Firefox returning `&nbsp;`s in exported file contents in `exportFile` and `getFiles`. ([ticket #204](https://github.com/OscarGodson/EpicEditor/issues/204)) thanks to @lamplightdev for the quick patch and @Gankro for the refactoring of `getFiles` and `exportFile`.
 - Theme paths with `http` or `https` now will ignore the `basePath` option so you link some themes to external CSS. ([ticket #196](https://github.com/OscarGodson/EpicEditor/issues/196))
 - Fixed preview content not being updated when `autoSave` is `false`. ([ticket #195](https://github.com/OscarGodson/EpicEditor/issues/195))
+- Fixed scrolling the whole web page when you clicked a hash link inside of EpicEditor in IE9 ([ticket #165](https://github.com/OscarGodson/EpicEditor/issues/165))
+- Cursor position is no longer lost when switching from preview to edit or vice versa in Firefox ([ticket #139](https://github.com/OscarGodson/EpicEditor/issues/139))
+- Fixed bug where, after doing the preview toggle keyboard shortcut in IE9, you'd lose focus on the editor ([ticket #134](https://github.com/OscarGodson/EpicEditor/issues/134))
 - Fixed IE9 fullscreen shortcut is triggering menu by changing the shortcut on windows to <kbd>ctrl+alt+f</kbd> ([ticket #82](https://github.com/OscarGodson/EpicEditor/issues/82))
+
+### API Changes
+
+The only API change for this release is that the `save` event will no longer fire for autosaves. If you want to catch both you will need to listen for the `autosave` event as well as the `save` event now. Also note that `save` will fire for implicit manual saves such as `open()` or `importFile()`.
 
 ## 0.2.0
 
