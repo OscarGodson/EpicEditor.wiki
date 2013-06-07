@@ -15,7 +15,7 @@
 
 ### Updates and Major Bug Fixes
 
-- Fix for Firefox returning `&nbsp;`s in exported file contents in `exportFile` and `getFiles`. ([ticket #204](https://github.com/OscarGodson/EpicEditor/issues/204)) thanks to [@lamplightdev](http://github.com/lamplightdev) for the quick patch and [@Gankro](http://github.com/Gankro)for the refactoring of `getFiles` and `exportFile`.
+- Fix for Firefox returning `&nbsp;`s in exported file contents in `exportFile` and `getFiles`. ([ticket #204](https://github.com/OscarGodson/EpicEditor/issues/204)) thanks to [@lamplightdev](http://github.com/lamplightdev) for the quick patch and [@Gankro](http://github.com/Gankro) for the refactoring of `getFiles` and `exportFile`.
 - Theme paths with `http` or `https` now will ignore the `basePath` option so you link some themes to external CSS. ([ticket #196](https://github.com/OscarGodson/EpicEditor/issues/196))
 - Fixed preview content not being updated when `autoSave` is `false`. ([ticket #195](https://github.com/OscarGodson/EpicEditor/issues/195))
 - Fixed scrolling the whole web page when you clicked a hash link inside of EpicEditor in IE9 ([ticket #165](https://github.com/OscarGodson/EpicEditor/issues/165))
