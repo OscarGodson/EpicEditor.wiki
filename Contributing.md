@@ -37,6 +37,7 @@ $ npm install
 
 1. **Fork** the project.
 2. **Create a topic branch off develop** e.g. `$ git checkout -b myfeature develop` `$ git checkout -b hotfix-1.2.1 master`.
+3. **Turn on `jake watch`** so changes will automatically get built. 
 3. **Add tests** where applicable.
 4. **Implement** your feature or bug fix. Changes to EpicEditor core should be made to the `src/` files. _Not the built files in `epiceditor/`._
 5. **Run tests**: `$ jake test` then go to: http://localhost:8888/test/tests.html
@@ -50,7 +51,7 @@ $ npm install
 The flow to update the docs is similar. Do steps 1 and 2 above then:
 
 1. Make your changes to the `/docs/*` files or `README.md`. NOTE: _`index.html` is built from the `README` and should not be directly modified_.
-2. If you modify the `README.md`, `header.html`, or `footer.html` files you'll need to run `$ jake docs` to rebuild `index.html` and see the changes.
+2. If you modify the `README.md`, `header.html`, or `footer.html` files you'll need to run `$ jake docs` to rebuild `index.html` and see the changes, _or_ you can just run `jake watch` and the docs will automatically be built when you save the `README.md` file.
 3. Follow steps 7 and 8 above.
 
 
