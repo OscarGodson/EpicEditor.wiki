@@ -1,5 +1,11 @@
 #Release Notes
 
+## 0.2.1.1
+
+### Hotfixes
+
+- Fix for Â for every space at reload ([ticket #248](https://github.com/OscarGodson/EpicEditor/issues/248))
+
 ## 0.2.1
 
 ### New Features
