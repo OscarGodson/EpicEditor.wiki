@@ -22,3 +22,6 @@ http://jsbin.com/avofuc/1/edit
 
 ### Making the editor and previewer visible on the same page at the same time
 https://gist.github.com/OscarGodson/d58ef4994ee703ce6622
+
+### Using Google-code-prettify to have a syntax highlighting
+https://github.com/OscarGodson/EpicEditor/issues/147#issuecomment-19862743
