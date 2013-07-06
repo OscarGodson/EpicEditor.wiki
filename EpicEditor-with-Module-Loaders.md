@@ -1,4 +1,4 @@
-## RequireJS
+### RequireJS
 
 In the requirejs config:
 ```
