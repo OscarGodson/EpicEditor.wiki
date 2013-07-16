@@ -11,6 +11,7 @@
 - EpicEditor for Monologue (https://github.com/jipiboily/monologue-markdown)
 - PlumaJS (http://plumajs.org)
 - Django EpicEditor (https://pypi.python.org/pypi/django-epiceditor)
+- Django-EpicEd (https://pypi.python.org/pypi/django-epiced)
 
 ## Planned:
 
