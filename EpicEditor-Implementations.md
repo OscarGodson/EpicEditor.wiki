@@ -1,17 +1,29 @@
 ## Currently:
 
+### Apps
+- Telesc.pe (http://telesc.pe/)
+
+### WordPress
 - EpicEditor for WordPress (https://github.com/sebnitu/epiceditor-for-wordpress)
 - Markdown on Save Improved 2 [WordPress plugin] (https://github.com/zmax/markdown-on-save-improved-2)
-- EpicEditor included in Drupal's WYSIWYG module (http://drupal.org/project/wysiwyg)
-- Telesc.pe (http://telesc.pe/)
-- AMD EpicEditor Jam package (http://jamjs.org/packages/#/details/EpicEditor)
-- EpicEditor Ruby Gem (http://rubygems.org/gems/epiceditor-rails)
-- Society of Balloons (http://www.matildaapp.com/editor)
-- EpicEditor for Statamic (https://github.com/statamic/Fieldtype-EpicEditor)
+
+### Ruby
+- EpicEditor Ruby Gem (http://rubygems.org/gems/epiceditor)
+- Rails EpicEditor Ruby Gem (http://rubygems.org/gems/epiceditor-rails)
 - EpicEditor for Monologue (https://github.com/jipiboily/monologue-markdown)
-- PlumaJS (http://plumajs.org)
+- Formtastic EpicEditor (http://rubygems.org/gems/formtastic-epiceditor)
+
+### Python
 - Django EpicEditor (https://pypi.python.org/pypi/django-epiceditor)
 - Django-EpicEd (https://pypi.python.org/pypi/django-epiced)
+
+### PHP
+- EpicEditor included in Drupal's WYSIWYG module (http://drupal.org/project/wysiwyg)
+- EpicEditor for Statamic (https://github.com/statamic/Fieldtype-EpicEditor)
+
+### JavaScript
+- AMD EpicEditor Jam package (http://jamjs.org/packages/#/details/EpicEditor)
+
 
 ## Planned:
 
