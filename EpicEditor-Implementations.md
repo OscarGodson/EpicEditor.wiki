@@ -13,6 +13,7 @@
 - Rails EpicEditor Ruby Gem (http://rubygems.org/gems/epiceditor-rails)
 - EpicEditor for Monologue (https://github.com/jipiboily/monologue-markdown)
 - Formtastic EpicEditor (http://rubygems.org/gems/formtastic-epiceditor)
+- Middleman Blog Editor v0.4 (http://awardwinningfjords.com/2013/04/08/middleman-blog-editor-04.html)
 
 ### Python
 - Django EpicEditor (https://pypi.python.org/pypi/django-epiceditor)
