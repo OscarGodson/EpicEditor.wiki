@@ -2,6 +2,7 @@
 
 ### Apps
 - Telesc.pe (http://telesc.pe/)
+- ACE by Axilent (http://www.axilent.com/products/ace/)
 
 ### WordPress
 - EpicEditor for WordPress (https://github.com/sebnitu/epiceditor-for-wordpress)
@@ -16,6 +17,7 @@
 ### Python
 - Django EpicEditor (https://pypi.python.org/pypi/django-epiceditor)
 - Django-EpicEd (https://pypi.python.org/pypi/django-epiced)
+- DPress, a Django Blog system (https://github.com/vicalloy/DPress)
 
 ### PHP
 - EpicEditor included in Drupal's WYSIWYG module (http://drupal.org/project/wysiwyg)
