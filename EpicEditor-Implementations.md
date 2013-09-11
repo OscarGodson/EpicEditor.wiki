@@ -2,6 +2,7 @@
 
 ### Apps
 - Telesc.pe (http://telesc.pe/)
+- The Stacks Project (http://stacks.math.columbia.edu)
 - ACE by Axilent (http://www.axilent.com/products/ace/)
 
 ### WordPress
