@@ -27,6 +27,7 @@
 - EpicEditor for Statamic (https://github.com/statamic/Fieldtype-EpicEditor)
 - Symfony2 BackenderEpiceditorBundle (https://github.com/backender/BackenderEpiceditorBundle)
 - Magento: Mage Markdown Module (https://github.com/SchumacherFM/Magento-Markdown)
+- Cotonti EpicEditor extension: http://www.cotonti.com/ru/extensions/editor-parser/epiceditor
 
 ### JavaScript
 - AMD EpicEditor Jam package (http://jamjs.org/packages/#/details/EpicEditor)
