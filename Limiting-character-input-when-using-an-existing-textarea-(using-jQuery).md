@@ -68,7 +68,6 @@ $(document).ready(function() {
 					var iframe2 = innerDoc1.querySelector("iframe");
 					idoc = iframe2.contentDocument;
 					ibody = idoc.body;
-					var caret = 3;
 					var sel = idoc.getSelection();
 					sel.collapse(false);
 	        	} else {
