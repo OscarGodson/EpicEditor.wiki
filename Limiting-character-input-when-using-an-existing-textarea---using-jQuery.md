@@ -103,4 +103,6 @@ The only thing I could not figure out was when Max characters were reached, put 
 If you can figure out how to get the 'caret' to the end after text is limited let me know!
 jesse@firetactic.com
 
+Also, this is just client-side validation, be sure to implement server-side validation as well.
+
 Enjoy!
