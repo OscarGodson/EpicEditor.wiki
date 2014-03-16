@@ -59,7 +59,8 @@ $(document).ready(function() {
 	        	if (len >= max)
 	        	{
 	        		$('#'+txtcount).text('You have reached the limit!').css({'color':'#ff0000'});
-	        		var editorContent = editor.getElement('editor').body.innerHTML;
+	        		var editorBody = editor.getElement('editor').body;
+	        		var editorContent = (editorBody.innerText || editorBody.textContent);
 	        		var editorContentBeforeMax = editorContent.substr(0, max);
 	        		$('#'+txtarea).val(editorContentBeforeMax);
 	        		editor._setupTextareaSync();
