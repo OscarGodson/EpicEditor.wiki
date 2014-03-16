@@ -8,6 +8,8 @@ Be sure to set
 
 **var max**
 
+Here is a demo video (I set the JS to 5 even though the description says 1500 because i didnt feel like typing 1500 characters, although i will set my **max** to 1500 for my end product) - https://www.youtube.com/watch?v=mrrfY15bTGY&hd=1
+
 ```
 $(document).ready(function() {
 
