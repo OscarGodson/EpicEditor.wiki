@@ -96,6 +96,6 @@ then in your document, you would have something resembling this
 	</div>
 </div>
 ```
-P.S. - This is my implementation using Laravel.
+P.S. - This is my implementation using Laravel. Be sure to apply display:none; to your original textarea.
 
 Enjoy!
