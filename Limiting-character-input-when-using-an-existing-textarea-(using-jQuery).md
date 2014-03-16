@@ -37,6 +37,8 @@ $(document).ready(function() {
 	var txtarea = 'description'; // Enter in the id of your textarea
 	var txtcount = 'limitDesc'; // Enter in the id of your span element that will display countdown
 	var max = 5; // Enter in the maximum characters (no quotes)
+	// DO NOT EDIT BELOW THIS LINE
+	var txtcountColor = $('#'+txtcount).css('color'); // get current counter color so we can restore after we change it	
 	$('#'+txtcount).text(max+' characters left'); // Display max on page load
 	$('#'+txtarea).on('keyup', function () {
 			var input = $(this);
@@ -60,7 +62,7 @@ $(document).ready(function() {
 					sel.collapse(false);
 	        	} else {
 	        		var char = max - len;
-	        		$('#'+txtcount).text(char + ' characters left');
+	        		$('#'+txtcount).text(char + ' characters left').css({'color':txtcountColor});
 	        	}
 	        },4);
 	    });
