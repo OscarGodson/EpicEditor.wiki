@@ -16,7 +16,7 @@ $(document).ready(function() {
 	var opts = {
 	  container: 'epiceditor',
 	  textarea: 'description',
-	  basePath: 'http://3dify.org/js/EpicEditor',
+	  basePath: 'http://mysite.com/js/EpicEditor',
 	  clientSideStorage: false,
 	  useNativeFullscreen: true,
 	  parser: marked,
