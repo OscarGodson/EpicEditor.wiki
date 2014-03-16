@@ -3,7 +3,9 @@ Here is the code I use in my project:
 Be sure to set
 
 **var txtarea**
+
 **var txtcount**
+
 **var max**
 
 ```
