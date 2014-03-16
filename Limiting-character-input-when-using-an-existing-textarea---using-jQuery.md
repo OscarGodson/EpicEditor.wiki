@@ -97,4 +97,9 @@ then in your document, you would have something resembling this
 ```
 P.S. - This is my implementation using Laravel. Be sure to apply display:none; to your original textarea.
 
+The only thing I could not figure out was when Max characters were reached, put cursor back at the end of the text, so I set it so when max character was reached to unfocus the area. not doing so would have put the cursor at the beginning and if another key was typed it would prepend the text and push off the characters on the end.
+
+If you can figure out how to get the 'caret' to the end after text is limited let me know!
+jesse@firetactic.com
+
 Enjoy!
