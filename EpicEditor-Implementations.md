@@ -33,6 +33,8 @@
 - AMD EpicEditor Jam package (http://jamjs.org/packages/#/details/EpicEditor)
 - NPM EpicEditor (https://npmjs.org/package/epiceditor)
 
+### Go (Golang)
+- Trident (Pitchfork) (https://trident.li)
 
 ## Planned:
 
