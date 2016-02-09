@@ -5,7 +5,7 @@ http://webwash.net/tutorials/using-epiceditor-drupal-7
 
 ###Using EpicEditor in rails4
 
-Code snippets http://stackoverflow.com/a/35285968/936494 howing how we can integrate EpicEditor in form and save the contents and then view the saved contents only in preview mode. It also demonstrates using custom options. 
+Code snippets http://stackoverflow.com/a/35285968/936494 showing how we can integrate EpicEditor in form and save the contents and then view the saved contents only in preview mode. It also demonstrates using custom options. 
 
 ###Using EpicEditor in rails3
 https://github.com/ithinco/blog/blob/gh-pages/_posts/2013-05-27-using-epiceditor-in-rails3.md
